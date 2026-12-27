@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "K155ID1")(type "KiCad")(uri "${KIPRJMOD}/K155ID1.kicad_sym")(options "")(descr "ND712 Mk00"))
+  (lib (name "LCSC_Optoelectronics.pretty")(type "KiCad")(uri "${KIPRJMOD}/LTV-851.kicad_sym")(options "")(descr ""))
+)

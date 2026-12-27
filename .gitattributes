@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.kicad_* -text whitespace=cr-at-eol
+fp-lib-table -text whitespace=cr-at-eol
+sym-lib-table -text whitespace=cr-at-eol
+*.png binary
+LICENSES/* -text whitespace=cr-at-eol,-blank-at-eof
+Arduino/** -text whitespace=cr-at-eol
+tests/*.py -text whitespace=cr-at-eol

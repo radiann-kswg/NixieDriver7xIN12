@@ -1,0 +1,10 @@
+ND712 | RadianN_kswg | CERN-OHL-P-2.0 for original hardware
+See LICENSE.md and NOTICE.md for scope and third-party notices.
+
+2026-12-27  RadianN_kswg  Initial combined source publication candidate
+  Mk00 driver and power: front legend only. Updated title and credit.
+  Kept original schematics, copper, footprints, drill and board outline.
+  Packaged project-local tables and LTV-851 symbol for portability.
+  Mk01 driver and power: unchanged r1 design sources. Included reference
+  parts lists, compatible Arduino example, checks and preview renders.
+  No authorization for fabrication or energization is implied.

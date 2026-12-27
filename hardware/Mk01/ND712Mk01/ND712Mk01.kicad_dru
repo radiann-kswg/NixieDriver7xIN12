@@ -1,0 +1,41 @@
+(version 1)
+# JLCPCB 製造下限（2026-10 時点の公式 capabilities、1-2層/1oz 基準）。
+# 4層は線幅/間隔 0.09mm まで可だが、ここでは安全側の2層値で統一。
+# 追加料金なしの推奨値（線幅/間隔 0.15mm、ビア 0.3/0.6mm）は Board Setup のネットクラス既定値で設定する。
+# 新規基板では <基板名>.kicad_dru としてコピーして使う。
+
+(rule "JLC track width"
+  (constraint track_width (min 0.10mm)))
+
+(rule "JLC copper clearance"
+  (constraint clearance (min 0.10mm)))
+
+(rule "JLC via"
+  (condition "A.Type == 'Via'")
+  (constraint hole_size (min 0.15mm))
+  (constraint via_diameter (min 0.25mm)))
+
+(rule "JLC PTH hole"
+  (condition "A.Type == 'Pad' && A.isPlated()")
+  (constraint hole_size (min 0.15mm))
+  (constraint annular_width (min 0.15mm)))
+
+(rule "JLC NPTH hole"
+  (condition "A.Type == 'Pad' && !A.isPlated()")
+  (constraint hole_size (min 0.50mm)))
+
+(rule "JLC hole to hole"
+  (constraint hole_to_hole (min 0.25mm)))
+
+(rule "JLC copper to edge"
+  (constraint edge_clearance (min 0.20mm)))
+
+(rule "JLC silkscreen text"
+  (layer "?.Silkscreen")
+  (constraint text_height (min 1.0mm))
+  (constraint text_thickness (min 0.15mm)))
+
+(rule "ND clear" (constraint clearance (min 0.20mm)))
+(rule "ND edge" (constraint edge_clearance (min 0.50mm)))
+(rule "ND trace" (constraint track_width (min 0.20mm)))
+(rule "ND high voltage" (condition "A.NetName == '*HV_*' || B.NetName == '*HV_*'") (constraint clearance (min 1.25mm)))
