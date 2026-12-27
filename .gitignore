@@ -53,3 +53,6 @@ __pycache__/
 *.bin
 *.exe
 build/
+
+# Mk01 J1 の自作簡易外形
+!hardware/Mk01/NixiePowerUnit-Mk01/lib/KLDX-0202-AC.wrl

@@ -6,7 +6,7 @@ Copyright © 2025–2026 RadianN_kswg
 
 | 範囲 | 適用するライセンス |
 |---|---|
-| `hardware/` の自作回路図、PCB、プロジェクト設定・設計ルール、自作シンボル・フットプリント、部品表の独自部分 | [CERN Open Hardware Licence Version 2 – Permissive](LICENSES/CERN-OHL-P-2.0.txt) · `CERN-OHL-P-2.0` |
+| `hardware/` の自作回路図、PCB、プロジェクト設定・設計ルール、自作シンボル・フットプリント・J1 の自作簡易3D外形、部品表の独自部分 | [CERN Open Hardware Licence Version 2 – Permissive](LICENSES/CERN-OHL-P-2.0.txt) · `CERN-OHL-P-2.0` |
 | `Arduino/` と `tests/` の自作ソースコード | [MIT](LICENSES/MIT.txt) |
 | README、各 BOARD.md、検査記録、基板レンダリングの独自部分 | [Creative Commons 表示 4.0 国際](LICENSES/CC-BY-4.0.txt) · `CC-BY-4.0` |
 | [NOTICE.md](NOTICE.md) に挙げた KiCad 由来の単体ライブラリ | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) と [KiCad の追加許諾](LICENSES/KiCad-Libraries.md) |

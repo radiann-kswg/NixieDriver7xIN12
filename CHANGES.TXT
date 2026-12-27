@@ -8,3 +8,8 @@ See LICENSE.md and NOTICE.md for scope and third-party notices.
   Mk01 driver and power: unchanged r1 design sources. Included reference
   parts lists, compatible Arduino example, checks and preview renders.
   No authorization for fabrication or energization is implied.
+
+2026-12-27  Mk01 power r2  /  RadianN_kswg
+  Reused the Mk00 jack land pattern. Updated sensing, inrush limiting,
+  shutdown drive and input filtering. Added a simplified J1 envelope.
+  Driver r1 and both Mk00 designs are unchanged. Prototype only.

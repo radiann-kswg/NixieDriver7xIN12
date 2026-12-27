@@ -71,19 +71,25 @@ def check(drv,pwr,original=None):
             assert at(u,4)==at('R12',2) and at(u,3)==g
     print('7 x (10 cathodes + A + DP), BCD, ULN, optos and clamps OK')
     nets=read(pwr)
-    assert at('J1',1)==at('F1',1) and at('F1',2)==at('D1',2)
+    assert at('J1',1)==at('F1',1) and at('F1',2)==at('FB1',1) and at('FB1',2)==at('D1',2)
     assert at('D1',1)==at('U1',1)==at('Q2',2)==at('Q1',2)==at('R11',1)==at('C1',1)==at('C2',1)
     assert at('U1',3)==at('C3',1)==at('C4',1)==at('J2',1)
     assert at('J3',3)==at('JP1',2) and at('J3',1)==at('R4',1)
     assert at('J4',1)==at('J5',1)==at('R1',1) and at('R1',2)==at('R2',1)
-    assert len(set(nets.values()))==len({at(k,p) for k,p in [('J1',1),('F1',2),('D1',1),('U1',2),('U1',3),('J4',1),('R1',2),('JP1',1),('JP1',2),('J3',1),('U2',2),('U2',1),('Q2',1),('Q1',1),('R5',2)]})==15
+    assert len(set(nets.values()))==len({at(k,p) for k,p in [('J1',1),('J1',3),('R12',1),('FB1',2),('Q3',3),('F1',2),('D1',1),('U1',2),('U1',3),('J4',1),('R1',2),('JP1',1),('JP1',2),('J3',1),('U2',2),('U2',1),('Q2',1),('Q1',1),('R5',2)]})==19
     assert at('R5',1)==at('J4',1) and at('R5',2)==at('R6',1)
     assert at('R6',2)==at('R7',1)==at('R8',2)==at('U2',2)
     assert at('U2',1)==at('R10',2) and at('U2',3)==at('R7',2)==at('R9',2)==at('U1',2)
     assert at('R11',2)==at('R10',1)==at('Q1',1)
     assert at('Q2',1)==at('Q1',3)==at('R8',1)==at('R9',1)
-    assert at('Q2',3)==at('JP1',1)
-    assert [values(pwr)['R'+str(k)] for k in range(4,12)]==['10k','220k','220k','9k1','15k','3k9','2k2','1k']
+    assert at('Q2',3)==at('R12',1) and at('R12',2)==at('JP1',1)
+    assert [values(pwr)['R'+str(k)] for k in range(4,12)]==['10k','220k 0.5%','220k 0.5%','8k66 0.1%','15k','3k9','2k2','1k']
     assert all(at(k,2)==at('U1',2) for k in 'J1 J2 J3 J4 J5 C1 C2 C3 C4 R2 R3 R4'.split())
+    assert at('J1',3).startswith('unconnected-') and list(nets.values()).count(at('J1',3))==1
+    assert at('C5',1)==at('U2',2) and at('C5',2)==at('U2',3)
+    assert at('Q3',1)==at('Q2',1) and at('Q3',2)==at('J3',1)
+    assert at('Q3',3)==at('R13',2) and at('R13',1)==at('J3',3)
+    v=values(pwr)
+    assert [v[r] for r in ('J1','FB1','R12','C5','R13','Q3')]==['DC 12V','120R 100MHz','4R7 2W','1n C0G','10k','2N7002']
     print('Power path, J3 SD/G/VIN, TL431 latch and MOSFET, 5V and HV bleeder OK')
 if __name__=='__main__':check(*sys.argv[1:])
