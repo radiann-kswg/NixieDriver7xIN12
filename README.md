@@ -7,19 +7,19 @@
 | Mk00　初代・シルク更新版 | Mk01　7連ソケット対応版 |
 |:---:|:---:|
 | [![Mk00 駆動基板の部品面。右に 1×12 の端子を7列配置](docs/images/Mk00-driver.png)](docs/images/Mk00-driver.png) | [![Mk01 駆動基板の部品面。右に 2×6 の端子を7列配置](docs/images/Mk01-driver.png)](docs/images/Mk01-driver.png) |
-| [ND712(Mk.00) 駆動基板](hardware/Mk00/NixieDriver_ND712Mk00/BOARD.md) · 2層 | [ND712(Mk.01) 駆動基板](hardware/Mk01/ND712Mk01/BOARD.md) · 4層 · 82 × 100 mm |
+| [ND712(Mk.00) 駆動基板](hardware/Mk00/NixieDriver_ND712Mk00/BOARD.md) · 2層 | [ND712(Mk.01) 駆動基板](hardware/Mk01/ND712Mk01/BOARD.md) · 4層 · 82 × 128 mm |
 | [![Mk00 電源基板の部品面。横置きのレギュレータと DC ジャック用端子](docs/images/Mk00-power.png)](docs/images/Mk00-power.png) | [![Mk01 電源基板の部品面。左に低圧入力、右に高圧端子](docs/images/Mk01-power.png)](docs/images/Mk01-power.png) |
 | [NixiePowerUnit Mk00](hardware/Mk00/NixiePowerUnit/BOARD.md) · 2層 | [NixiePowerUnit Mk01](hardware/Mk01/NixiePowerUnit-Mk01/BOARD.md) · 2層 · 72 × 58 mm |
 
-画像を選ぶと拡大できます。いずれも KiCad による部品面のレンダリングで、縮尺は異なります。3D モデルがない部品はパッドのみ表示しています。Mk00 駆動基板は画像作成用の一時コピーだけで外形の隙間を閉じました。[設計データとの差と検査結果](docs/verification.md)を参照してください。
+画像を選ぶと拡大できます。いずれも KiCad による部品面のレンダリングで、縮尺は異なります。Mk01 の J1〜J7 は画像用の簡易モデルです。3D モデルがない部品はパッドのみ表示しています。Mk00 駆動基板は画像作成用の一時コピーだけで外形の隙間を閉じました。[設計データとの差と検査結果](docs/verification.md)を参照してください。
 
 ## 版を選ぶ
 
 **Mk00** は初代の配線を調べるための保存版です。表面の銘板と署名を Mk01 に合わせました。回路図、配線、部品位置、取付穴、外形は初代のままです。電源出力の接続や外形などに既存の指摘があります。
 
-**Mk01** は駆動 r1 と別電源 r2 の組です。電源 J1 は Mk00 と同じ3つの長穴を使う DC ジャックです。12 V・1.0 A アダプター、外径 5.5／内径 2.1 mm、センタープラスを想定しています。[ジャックの外形・端子と未確認事項](hardware/Mk01/NixiePowerUnit-Mk01/BOARD.md)を参照してください。
+**Mk01** は駆動 r2 と別電源 r2 の組です。電源 J1 は Mk00 と同じ3つの長穴を使う DC ジャックです。12 V・1.0 A アダプター、外径 5.5／内径 2.1 mm、センタープラスを想定しています。[ジャックの外形・端子と未確認事項](hardware/Mk01/NixiePowerUnit-Mk01/BOARD.md)を参照してください。
 
-駆動基板は7桁の金属枠付きソケットをハーネスで接続する構成です。J1〜J7 を 1×12 から 2×6 に変更し、数字・陽極・小数点の端子番号、J9 の桁選択順と J10 の BCD・小数点の順を維持しています。**旧版の電源ハーネスは流用できません。** 駆動 IC は U1 に K155ID1 または SN74141N の一方を使う設計です。U10 は ULN2803A、U11 は SN74HCT125N です。
+駆動基板は7桁の金属枠付きソケットをハーネスで接続する構成です。J1〜J7 を 1×12 から Molex Micro-Fit 3.0 の 2×6 に変更し、数字・陽極・小数点の端子番号、J9 の桁選択順と J10 の BCD・小数点の順を維持しています。**旧版の電源ハーネスは流用できません。** 駆動 IC は U1 に K155ID1 または SN74141N の一方を使う設計です。U10 は ULN2803A、U11 は SN74HCT125N です。
 
 ## 設計を読む
 
@@ -32,7 +32,7 @@
 | Mk00 | [KiCad プロジェクト](hardware/Mk00/NixieDriver_ND712Mk00/NixieDriver_ND712Mk00.kicad_pro) | [KiCad プロジェクト](hardware/Mk00/NixiePowerUnit/NixiePowerUnit.kicad_pro) |
 | Mk01 | [KiCad プロジェクト](hardware/Mk01/ND712Mk01/ND712Mk01.kicad_pro) · [部品表](hardware/Mk01/ND712Mk01/BOM.csv) | [KiCad プロジェクト](hardware/Mk01/NixiePowerUnit-Mk01/NixiePowerUnit-Mk01.kicad_pro) · [部品表](hardware/Mk01/NixiePowerUnit-Mk01/BOM.csv) |
 
-部品表の数量は基板1枚分です。`Top-SMD` は表面実装、`Hand` は手はんだ想定です。部品表は構成の確認用で、在庫や発注可否を示すものではありません。外付け昇圧器、管、ソケット、配線材は別途検討が必要です。
+[Mk01 電線側部品表](hardware/Mk01/ND712Mk01/Harness-BOM.csv) は全極使用を想定しています。駆動 r1 の 2.54 mm ハーネスは流用できません。基板部品表の数量は1枚分です。`Top-SMD` は表面実装、`Hand` は手はんだ想定です。部品表は構成の確認用で、在庫や発注可否を示すものではありません。外付け昇圧器、管、ソケット、配線材は別途検討が必要です。
 
 ## 表示制御
 

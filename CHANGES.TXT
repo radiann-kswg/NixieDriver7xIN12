@@ -13,3 +13,7 @@ See LICENSE.md and NOTICE.md for scope and third-party notices.
   Reused the Mk00 jack land pattern. Updated sensing, inrush limiting,
   shutdown drive and input filtering. Added a simplified J1 envelope.
   Driver r1 and both Mk00 designs are unchanged. Prototype only.
+
+2026-12-29  Mk01 driver r2  /  RadianN_kswg
+  J1〜J7 を Molex 43045-1212 に変更。配線と GND ビア、外形、
+  部品表、ハーネス資料、画像、検査を更新。Mk00 と別電源の回路は変更なし。

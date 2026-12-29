@@ -16,7 +16,7 @@ KiCad community / KiCad Libraries contributors による [kicad-symbols](https:/
 | [Opto_851.kicad_mod](hardware/Mk01/ND712Mk01/lib/ND.pretty/Opto_851.kicad_mod) | Package_DIP の DIP-4_W7.62mm を元にパッド形状・寸法等を調整。 |
 | [Tube_12.kicad_mod](hardware/Mk01/ND712Mk01/lib/ND.pretty/Tube_12.kicad_mod) | Connector_PinSocket_2.54mm の PinSocket_2x06_P2.54mm_Vertical を元にパッドと穴の寸法等を調整。 |
 
-標準ライブラリ一式やメーカー提供の 3D モデルは含みません。Mk01 電源 J1 の [簡易外形](hardware/Mk01/NixiePowerUnit-Mk01/lib/KLDX-0202-AC.wrl) は [Kycon 公称寸法](https://www.kycon.com/Pub_Eng_Draw/KLDX-0202-AC%20%26%20BC.pdf) を基に自作しました。画像は KiCad 10.0.9 の表示結果です。Mk00 のモデル参照には `KICAD9_3DMODEL_DIR` を使用します。必要に応じて手元の標準モデルのフォルダを指定してください。
+標準ライブラリ一式やメーカー提供の 3D モデルは含みません。Mk01 電源 J1 の [簡易外形](hardware/Mk01/NixiePowerUnit-Mk01/lib/KLDX-0202-AC.wrl) は [Kycon 公称寸法](https://www.kycon.com/Pub_Eng_Draw/KLDX-0202-AC%20%26%20BC.pdf) を基に自作しました。Mk01 駆動 J1〜J7 はレンダリング専用に簡略化した自作形状です。設計では KiCad 標準フットプリントを参照します。画像は KiCad 10.0.9 の表示結果です。Mk00 のモデル参照には `KICAD9_3DMODEL_DIR` を使用します。必要に応じて手元の標準モデルのフォルダを指定してください。
 
 ## シルクの書体
 

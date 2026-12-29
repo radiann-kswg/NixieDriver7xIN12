@@ -1,4 +1,4 @@
-(kicad_sch(version 20250114)(generator "eeschema")(uuid "05fe3f50-975c-5d7b-ab19-389ae327a94d")(paper "A4")(title_block(title "ND712Mk01 / Interfaces")(date "2026-12-27")(rev "Mk01 draft")(company "ND712 / @RadianN_kswg")(comment 1 "Prototype - not for energization"))
+(kicad_sch(version 20250114)(generator "eeschema")(uuid "05fe3f50-975c-5d7b-ab19-389ae327a94d")(paper "A4")(title_block(title "ND712Mk01 / Interfaces")(date "2026-12-29")(rev "Mk01 r2")(company "ND712 / @RadianN_kswg")(comment 1 "Prototype - not for energization"))
 (lib_symbols
 (symbol "ND:D_xh" (pin_names(hide yes)) (exclude_from_sim no)(in_bom yes)(on_board yes)
 (property "Reference" "J" (at 0 5.8100000000000005 0) (effects (font (size 1.13 1.13)) ))
