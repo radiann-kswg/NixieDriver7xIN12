@@ -71,6 +71,8 @@ python tests/check_nets.py "$dst/ND712Mk01.net" "$dst/NixiePowerUnit-Mk01.net" "
 
 ## 実機が必要な確認
 
+[r2 の照合結果と EMC の7項目](review-r2.md)に、電源・ハーネスの検証条件と[隣接112組の検査](../tests/check_r2_review.py)の実行方法を記載した。
+
 [駆動 r2 と別電源 r2 の試験計画](bench-r2.md)に圧着工具の適用範囲、絶縁の確認箇所、EMC の比較条件をまとめた。全項目未測定。
 
 導通・絶縁、コネクタと既設ハーネスの耐圧・誤接続対策、昇圧器の端子・無負荷時電圧、遮断・放電、温度、点灯電流、残光、小数点、EMC はこの検査で保証できない。外部電源を切っても電荷が残り得るため、経過時間や消灯だけで無電圧と判断しない。[蓄積エネルギーと無電圧確認の参考資料](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333)を参照。
