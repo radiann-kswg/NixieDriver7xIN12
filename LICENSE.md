@@ -10,6 +10,7 @@ Copyright © 2025–2026 RadianN_kswg
 | `Arduino/` と `tests/` の自作ソースコード | [MIT](LICENSES/MIT.txt) |
 | README、各 BOARD.md、検査記録、基板レンダリングの独自部分 | [Creative Commons 表示 4.0 国際](LICENSES/CC-BY-4.0.txt) · `CC-BY-4.0` |
 | [NOTICE.md](NOTICE.md) に挙げた KiCad 由来の単体ライブラリ | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) と [KiCad の追加許諾](LICENSES/KiCad-Libraries.md) |
+| [SOUL.md](SOUL.md) と `prompts/` のロールプレイ設定 | [CC BY-NC 4.0 とガイドライン](ROLEPLAY-LICENSE.md) · 上の各ライセンスの対象外 |
 
 ハードウェア設計を他のモジュールに組み込めるよう、許容型の [CERN-OHL-P](https://ohwr.org/licences/) を選びました。設計の再配布時は適用される表示を保ち、改変した場合は日付と変更内容を明示してください。製品を渡す際も受取人が関連する表示を参照できるようにしてください。[変更履歴](CHANGES.TXT)と[帰属表示](NOTICE.md)も設計に付随します。
 
